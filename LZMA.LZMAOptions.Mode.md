@@ -1,0 +1,10 @@
+# [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAOptions](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAOptions).Mode
+
+## Property Declaration
+```vbnet
+ Dim Mode As LZMA.LZMAMode
+```
+
+## Remarks
+
+Gets and sets the Mode option.
