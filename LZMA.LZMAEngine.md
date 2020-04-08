@@ -19,9 +19,9 @@ Representing a LZMA encoder or decoder, this class serves as the common ancestor
 * [TotalOut](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.TotalOut)
 
 ## Properties
-* [IsOpen](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.IsOpen)
-* [MemoryLimit](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.MemoryLimit)
-* [MemoryUse](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.MemoryUse)
+* [IsOpen As Boolean](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.IsOpen)
+* [MemoryLimit As UInt64](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.MemoryLimit)
+* [MemoryUse As UInt64](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.MemoryUse)
 
 ## Subclasses
 * [BasicDecoder](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs.BasicDecoder)
