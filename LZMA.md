@@ -21,6 +21,8 @@ Contains all methods, properties, classes, etc. relating to LZMA.
 * [Compressor](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Compressor)
 * [Decompressor](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Decompressor)
 
+## Submodules
+* [Codecs](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs)
 
 ##  Methods
 
@@ -39,6 +41,13 @@ Contains all methods, properties, classes, etc. relating to LZMA.
 * [IsXZCompressed](https://github.com/charonn0/RB-liblzma/wiki/LZMA.IsXZCompressed)
 * [VersionNumber](https://github.com/charonn0/RB-liblzma/wiki/LZMA.VersionNumber)
 * [VersionString](https://github.com/charonn0/RB-liblzma/wiki/LZMA.VersionString)
+
+## Enumerations
+* [ChecksumType](https://github.com/charonn0/RB-liblzma/wiki/LZMA.ChecksumType)
+* [Codec](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codec)
+* [EncodeAction](https://github.com/charonn0/RB-liblzma/wiki/LZMA.EncodeAction)
+* [LZMAMode](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAMode)
+* [MatchFinder](https://github.com/charonn0/RB-liblzma/wiki/LZMA.MatchFinder)
 
 ## Properties
 * [CPUCount](https://github.com/charonn0/RB-liblzma/wiki/LZMA.CPUCount)
