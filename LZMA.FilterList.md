@@ -1,6 +1,6 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).FilterList
 
-## Interface declaration
+## Class declaration
 ```vbnet
  Protected Class FilterList
 ```
