@@ -20,7 +20,7 @@ Representing a LZMA encoder or decoder, this class serves as the common ancestor
 
 ## Properties
 * [IsOpen](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.IsOpen)
-* MemoryLimit[](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.MemoryLimit)
+* [MemoryLimit](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.MemoryLimit)
 * [MemoryUse](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.MemoryUse)
 
 ## Subclasses
