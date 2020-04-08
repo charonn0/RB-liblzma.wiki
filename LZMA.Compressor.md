@@ -7,7 +7,7 @@
 
 ## Remarks
 
-Represents an encoder subclass of LZMAEngine.
+Represents an encoder subclass of [LZMAEngine](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine).
 
 ##  Methods
 
