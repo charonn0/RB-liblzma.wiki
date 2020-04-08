@@ -19,3 +19,7 @@ A new instance of LZMAStream, or Nil on error
 
 ## Remarks
 Creates a new XZ stream for writing. Compressed data will be written to the `OutputStream` object.
+
+## See also
+* [LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).[Write](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream.Write)
+* [LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).[Open](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream.Open)
