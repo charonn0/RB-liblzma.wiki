@@ -1,6 +1,6 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).LZMAEngine
 
-## Interface declaration
+## Class declaration
 ```vbnet
  Protected Class LZMAEngine
 ```
