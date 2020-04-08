@@ -1,4 +1,4 @@
-# [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAEngine](https://github.com/charonn0/RB-liblzma/wiki/LZMAEngine).LastError
+# [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAEngine](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine).LastError
 
 ## Method Signature
 ```vbnet
