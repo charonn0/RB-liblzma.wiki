@@ -10,14 +10,12 @@
 |Name|Type|Comment|
 |----|----|-------|
 |OutputStream|`Writeable`, `FolderItem`|Compressed output will be written to this object|
-|CompressionLevel|Integer|Optional. The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
+|Preset|UInt32|The compression level for the stream. Valid levels are `1`(fast) to `9`(best)|
+|Checksum|[ChecksumType](https://github.com/charonn0/RB-liblzma/wiki/LZMA.ChecksumType)|The type of checksum to use.|
 |Overwrite|Boolean|Optional. If `True`, the `OutputStream` FolderItem is overwritten if it exists.|
-|[CompressionStrategy](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Deflater.Strategy)|Integer|Optional. The compression strategy for the stream.|
-|Encoding|Integer|Optional. The type of compression.|
-|MemoryLevel|Integer|Optional. The memory level.|
 
 ## Return value
 A new instance of LZMAStream, or Nil on error
 
 ## Remarks
-Creates a new deflate stream for writing. Compressed data will be written to the `OutputStream` object.
+Creates a new XZ stream for writing. Compressed data will be written to the `OutputStream` object.
