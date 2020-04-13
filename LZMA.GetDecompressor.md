@@ -1,4 +1,4 @@
-# [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).IsXZCompressed
+# [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).GetDecompressor
 
 ## Method Signature
 ```vbnet 
