@@ -1,4 +1,4 @@
-# [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).CompressBound
+# [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).CRC32
 
 ## Method Signature
 ```vbnet 
