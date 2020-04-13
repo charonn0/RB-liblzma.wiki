@@ -1,4 +1,4 @@
-# [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).ChecksumLength
+# [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).IsChecksumTypeAvailable
 
 ## Method Signature
 ```vbnet 
