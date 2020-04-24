@@ -2,13 +2,14 @@
 
 ## Method Signature
 ```vbnet 
- Sub Constructor(MemoryLimit As UInt64 = 0)
+ Sub Constructor(Preset As UInt32, Filters As LZMA.FilterList, Checksum As LZMA.ChecksumType)
 ```
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|MemoryLimit|`UInt64`|The maximum memory use limit. Specify zero to disable the limit.|
-
+|Preset|`UInt32`|The compression preset level (0-9).|
+|Filters|[FilterList](https://github.com/charonn0/RB-liblzma/wiki/LZMA.FilterList)|The list of filters to use.|
+|Checksum|[ChecksumType](https://github.com/charonn0/RB-liblzma/wiki/LZMA.ChecksumType)|The type of checksum to use.|
 
 ## Remarks
 Constructs a XZEncoder. 
