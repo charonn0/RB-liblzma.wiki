@@ -15,7 +15,7 @@ This class performs compression of raw LZMA streams.
 
 * [_AvailIn_](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.AvailIn)
 * [_AvailOut_](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.AvailOut)
-* [**Constructor**](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.AvailOut)
+* [**Constructor**](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs.RawEncoder.Constructor)
 * [_LastError_](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.LastError)
 * [_Perform_](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.Perform)
 * [_TotalIn_](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.TotalIn)
