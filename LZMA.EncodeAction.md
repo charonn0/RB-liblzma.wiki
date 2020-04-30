@@ -9,3 +9,6 @@
    Finish=3
    FullBarrier=4
 ```
+
+## See also
+* [LZMAEngine.Perform](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.Perform)
