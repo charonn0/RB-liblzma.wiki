@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Returns an instance of a subclass of [LZMAEngine](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine) which implements the Decompressor interface. The returned object may be passed to [LZMAStream.Constructor(Decompressor, Readable)](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.Constructor) or may be used directly. The `Codec` parameter specifies what sort of container format was used. `Codec.Detect` can detect XZ and LZMA2, but not LZMA1. 
+Returns an instance of a subclass of [LZMAEngine](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine) which implements the [Decompressor](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Decompressor) interface. The returned object may be passed to [LZMAStream.Constructor(Decompressor, Readable)](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream.Constructor) or may be used directly. The `Codec` parameter specifies what sort of container format was used. `Codec.Detect` can detect XZ and LZMA2, but not LZMA1. 
 
 The `MemoryLimit` parameter determines how much memory the Decompressor may use. A `MemoryLimit` of zero means no limit. 
 
