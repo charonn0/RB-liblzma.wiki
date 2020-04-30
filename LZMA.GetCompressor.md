@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Returns an instance of a subclass of [LZMAEngine](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine) which implements the Compressor interface. The returned object may be passed to [LZMAStream.Constructor(Compressor, Writeable)](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream.Constructor) or may be used directly.
+Returns an instance of a subclass of [LZMAEngine](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine) which implements the [Compressor](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Compressor) interface. The returned object may be passed to [LZMAStream.Constructor(Compressor, Writeable)](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream.Constructor) or may be used directly.
 
 The `Codec` parameter specifies what sort of container format should be used. `Codec.Detect` is equivalent to `Codec.XZ`.
 
