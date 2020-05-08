@@ -10,7 +10,7 @@
 |----|----|-------|
 |ReadFrom|Readable|The stream from which to read data.|
 |WriteTo|Writeable|The stream to which data will be written.|
-|Action|EncodeAction|The action to perform.|
+|Action|[EncodeAction](https://github.com/charonn0/RB-liblzma/wiki/LZMA.EncodeAction)|The action to perform.|
 |ReadCount|Int64|The number of  bytes to read. Specify `-1` to read until `ReadFrom.EOF`.|
 
 ## Return value
