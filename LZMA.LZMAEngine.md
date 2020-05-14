@@ -7,7 +7,7 @@
 
 ## Remarks
 
-This is an abstract class representing the common ancestor for all the encoder and decoder classes. It supplies the concrete methods for the [Compressor](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Compressor) and [Decompressor](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Decompressor) interfaces implemented by its subclasses, but does not implement either interface itself. 
+This abstract class is the common ancestor for all the encoder and decoder classes. It supplies the concrete methods for the [Compressor](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Compressor) and [Decompressor](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Decompressor) interfaces implemented by its subclasses, but does not implement either interface itself. 
 
 ##  Methods
 
