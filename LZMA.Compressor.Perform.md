@@ -18,7 +18,7 @@ Returns `True` if the operation succeeded.
 
 ## Remarks
 
-Performs compression or decompression depending on the subclass it's called on.
+Performs compression.
 
 ## See also
 
