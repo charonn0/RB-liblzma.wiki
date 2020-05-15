@@ -11,4 +11,4 @@ Returns the total number of input bytes processed so far.
 
 ## See also
 
-* [LZMAEngine.TotalIn](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Compressor)
+* [LZMAEngine.TotalIn](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine.TotalIn)
