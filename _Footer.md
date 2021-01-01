@@ -1,3 +1,3 @@
 [Wiki home](https://github.com/charonn0/RB-liblzma/wiki/) | [Project page](https://github.com/charonn0/RB-liblzma) | [Bugs](https://github.com/charonn0/RB-liblzma/issues)
 
-_Text and code examples are Copyright ©2020 Andrew Lambert, offered under the [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) License._
+_Text and code examples are Copyright ©2020-21 Andrew Lambert, offered under the [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) License._
