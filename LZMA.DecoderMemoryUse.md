@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).DecoderMemoryUse
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Protected Function DecoderMemoryUse(Preset As UInt32) As UInt64
 ```
 

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).MatchFinder
 
 ## Enumeration
-```vbnet 
+```realbasic 
  Protected Enum MatchFinder
    MF_HC3 = &h03
    MF_HC4=&h04

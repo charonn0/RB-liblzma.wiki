@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[Codecs](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs).RawEncoder
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class RawEncoder
  Inherits LZMAEngine
  Implements Compressor

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).EncodeAction
 
 ## Enumeration
-```vbnet 
+```realbasic 
  Protected Enum EncodeAction
    Run=0
    SyncFlush=1

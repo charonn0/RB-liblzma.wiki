@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAOptions](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAOptions).PresetDictionary
 
 ## Property Declaration
-```vbnet
+```realbasic
  Dim PresetDictionary As Ptr
 ```
 

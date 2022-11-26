@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAOptions](https://github.com/charonn0/RB-liblzma/wiki/LZMAOptions).Constructor
 
 ## Method Signatures
-```vbnet
+```realbasic
  Sub Constructor(Preset As UInt32)
  Sub Constructor(FromData As MemoryBlock)
 ```

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[Codecs](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs).[XZEncoder](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs.XZEncoder).Constructor
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Sub Constructor(Preset As UInt32, Filters As LZMA.FilterList, Checksum As LZMA.ChecksumType)
 ```
 ## Parameters

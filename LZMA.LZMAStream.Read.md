@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).Read
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Function Read(Count As Integer, encoding As TextEncoding = Nil) As String Implements Readable.Read
 ```
 

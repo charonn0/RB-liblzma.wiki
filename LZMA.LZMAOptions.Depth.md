@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAOptions](https://github.com/charonn0/RB-liblzma/wiki/LZMAOptions).Depth
 
 ## Property Declaration
-```vbnet
+```realbasic
  Dim Depth As UInt32
 ```
 

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).DecodeUInt64
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Protected Function DecodeUInt64(EncodedForm As MemoryBlock) As UInt64
 ```
 

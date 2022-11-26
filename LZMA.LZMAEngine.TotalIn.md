@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAEngine](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine).TotalIn
 
 ## Method Signature
-```vbnet
+```realbasic
  Function TotalIn() As UInt64 Implements Compressor.TotalIn, Decompressor.TotalIn
 ```
 

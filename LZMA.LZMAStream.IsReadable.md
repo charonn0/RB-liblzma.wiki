@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).IsReadable
 
 ## Property declaration
-```vbnet 
+```realbasic 
  Dim IsReadable As Boolean
 ```
 

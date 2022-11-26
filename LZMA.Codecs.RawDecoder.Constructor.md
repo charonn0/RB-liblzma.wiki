@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[Codecs](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs).[RawDecoder](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs.RawDecoder).Constructor
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Sub Constructor(Filters As LZMA.FilterList, Header As MemoryBlock)
 ```
 ## Parameters

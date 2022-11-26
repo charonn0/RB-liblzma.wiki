@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).Decompressor
 
 ## Interface declaration
-```vbnet
+```realbasic
  Protected Inferface Decompressor
 ```
 

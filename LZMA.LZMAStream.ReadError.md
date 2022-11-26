@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).ReadError
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Function ReadError() As Boolean Implements Readable.ReadError
 ```
 

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[FilterList](https://github.com/charonn0/RB-liblzma/wiki/FilterList).Remove
 
 ## Method Signature
-```vbnet
+```realbasic
  Sub Remove(Index As Integer)
 ```
 

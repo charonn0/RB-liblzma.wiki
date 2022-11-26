@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).Codecs
 
 ## Module declaration
-```vbnet
+```realbasic
  Protected Module Codecs
 ```
 

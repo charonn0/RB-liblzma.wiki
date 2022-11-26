@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).CompressBound
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Protected Function CompressBound(UncompressedSize As UInt32) As UInt32
 ```
 

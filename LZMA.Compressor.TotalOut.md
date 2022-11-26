@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[Compressor](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Compressor).TotalOut
 
 ## Method Signature
-```vbnet
+```realbasic
  Function TotalOut() As UInt64
 ```
 

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[Decompressor](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Decompressor).Perform
 
 ## Method Signature
-```vbnet
+```realbasic
  Function Perform(ReadFrom As Readable, WriteTo As Writeable, Action As LZMA.EncodeAction, ReadCount As Int64) As Boolean
 ```
 

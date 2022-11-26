@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).ChecksumType
 
 ## Enumeration
-```vbnet 
+```realbasic 
  Protected Enum ChecksumType
    None=0
    CRC32=1

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[FilterList](https://github.com/charonn0/RB-liblzma/wiki/FilterList).FilterID
 
 ## Method Signatures
-```vbnet
+```realbasic
  Function FilterID(Index As Integer) As UInt64
  Sub FilterID(Index As Integer, Assigns NewFilter As UInt64)
 ```

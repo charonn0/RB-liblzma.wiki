@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).Create
 
 ## Method Signatures
-```vbnet 
+```realbasic 
  Shared Function Create(OutputStream As Writeable, Preset As UInt32, Checksum As LZMA.ChecksumType = LZMA.ChecksumType.CRC32) As LZMA.LZMAStream
  Shared Function Create(OutputStream As FolderItem, Preset As UInt32, Checksum As LZMA.ChecksumType = LZMA.ChecksumType.CRC32, Overwrite As Boolean = False) As LZMA.LZMAStream
 ```

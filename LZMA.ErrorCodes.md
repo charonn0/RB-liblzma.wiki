@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).ErrorCodes
 
 ## Enum Declaration
-```vbnet
+```realbasic
 Protected Enum ErrorCodes
   OK=0
   StreamEnd=1

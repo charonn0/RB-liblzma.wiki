@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAOptions](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAOptions).Mode
 
 ## Property Declaration
-```vbnet
+```realbasic
  Dim Mode As LZMA.LZMAMode
 ```
 

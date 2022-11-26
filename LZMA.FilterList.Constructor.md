@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[FilterList](https://github.com/charonn0/RB-liblzma/wiki/FilterList).Constructor
 
 ## Method Signature
-```vbnet
+```realbasic
  Sub Constructor(Preset As UInt32 = 0, FilterID As UInt64 = LZMA.LZMA_FILTER_LZMA2)
  Sub Constructor(CopyFrom As LZMA.FilterList)
 ```

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).VersionString
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Protected Function VersionString() As String
 ```
 

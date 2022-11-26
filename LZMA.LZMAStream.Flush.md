@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).Flush
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Private Sub Flush() Implements Writeable.Flush
  Sub Flush(Flushing As LZMA.EncodeAction)
 ```

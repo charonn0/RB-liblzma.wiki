@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).EOF
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Function EOF() As Boolean Implements Readable.EOF
 ```
 

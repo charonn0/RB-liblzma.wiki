@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[FilterList](https://github.com/charonn0/RB-liblzma/wiki/FilterList).IsDecoderSupported
 
 ## Shared Method Signature
-```vbnet
+```realbasic
   Shared Function IsDecoderSupported(FilterID As UInt64) As Boolean
 ```
 

@@ -1,14 +1,14 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).CRC32
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Protected Function CRC32(Data As MemoryBlock, LastCRC As UInt32 = 0, DataSize As UInt32 = 0) As UInt32
 ```
 
 ## Remarks
 Calculate the CRC32 checksum for the Data. Pass back the returned value to continue processing. 
 
-```vbnet
+```realbasic
   Dim crc As UInt32
   Do
     crc = CRC32(NextData, crc)

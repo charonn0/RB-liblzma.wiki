@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[Codecs](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs).BasicEncoder
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class BasicEncoder
  Inherits LZMAEngine
  Implements Compressor

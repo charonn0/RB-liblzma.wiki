@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).Write
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Sub Write(Text As String) Implements Writeable.Write
 ```
 

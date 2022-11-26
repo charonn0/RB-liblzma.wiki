@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[FilterList](https://github.com/charonn0/RB-liblzma/wiki/FilterList).Operator_Convert
 
 ## Method Signature
-```vbnet
+```realbasic
  Function Operator_Convert() As Ptr
 ```
 

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).Constructor
 
 ## Method Signatures
-```vbnet 
+```realbasic 
  Sub Constructor(Source As MemoryBlock, Preset As UInt32 = 6, MemoryLimit As UInt64 = 0, Checksum As LZMA.ChecksumType = LZMA.ChecksumType.CRC32)
  Sub Constructor(Source As BinaryStream, Preset As UInt32 = 6, MemoryLimit As UInt64 = 0, Checksum As LZMA.ChecksumType = LZMA.ChecksumType.CRC32)
  Sub Constructor(Engine As LZMA.Compressor, Destination As Writeable)
@@ -38,7 +38,7 @@ Constructs a LZMAStream. If the `Source` as a MemoryBlock has a `Size` of zero, 
 ## Example
 This example creates a LZMAStream from a zero-length MemoryBlock and writes(compresses) as string into it, then it creates a second LZMAStream for reading the compressed string:
 
-```vbnet
+```realbasic
   Dim data As New MemoryBlock(0)
   Dim z As New zlib.LZMAStream(data)
   z.Write("Hello, world!")

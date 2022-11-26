@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[FilterList](https://github.com/charonn0/RB-liblzma/wiki/FilterList).Append
 
 ## Method Signature
-```vbnet
+```realbasic
  Sub Append(FilterID As UInt64, Options As LZMA.LZMAOptions)
 ```
 

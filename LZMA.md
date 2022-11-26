@@ -1,7 +1,7 @@
 # LZMA
 
 ## Module declaration
-```vbnet
+```realbasic
  Module LZMA
 ```
 

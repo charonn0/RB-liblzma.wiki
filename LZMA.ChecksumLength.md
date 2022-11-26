@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).ChecksumLength
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Protected Function ChecksumLength(Type As LZMA.ChecksumType) As UInt32
 ```
 

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).IsXZCompressed
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Function IsXZCompressed(Extends TargetFile As FolderItem) As Boolean
  Function IsXZCompressed(Extends Target As MemoryBlock) As Boolean
 ```

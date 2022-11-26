@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAEngine](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAEngine).AvailIn
 
 ## Method Signature
-```vbnet
+```realbasic
  Function AvailIn() As UInt32 Implements Decompressor.AvailIn
 ```
 

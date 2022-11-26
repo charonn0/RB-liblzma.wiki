@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).Open
 
 ## Method Signatures
-```vbnet 
+```realbasic 
  Shared Function Open(InputStream As Readable, Codec As LZMA.Codec = LZMA.Codec.Detect) As LZMA.LZMAStream
  Shared Function Open(InputStream As FolderItem, Codec As LZMA.Codec = LZMA.Codec.Detect) As LZMA.LZMAStream
 ```

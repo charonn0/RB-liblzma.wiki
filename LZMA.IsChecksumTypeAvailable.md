@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).IsChecksumTypeAvailable
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Protected Function IsChecksumTypeAvailable(Type As LZMA.ChecksumType) As Boolean
 ```
 

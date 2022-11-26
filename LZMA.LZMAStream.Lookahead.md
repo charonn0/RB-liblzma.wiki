@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).Lookahead
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Function Lookahead(encoding As TextEncoding = Nil) As String
 ```
 

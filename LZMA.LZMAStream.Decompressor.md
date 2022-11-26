@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAStream](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAStream).Decompressor
 
 ## Property declaration
-```vbnet 
+```realbasic 
  Dim Decompressor As LZMA.Decompressor
  ```
 

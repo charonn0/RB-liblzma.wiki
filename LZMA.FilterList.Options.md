@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[FilterList](https://github.com/charonn0/RB-liblzma/wiki/FilterList).Options
 
 ## Method Signatures
-```vbnet
+```realbasic
  Function Options(Index As Integer) As LZMA.LZMAOptions
  Sub Options(Index As Integer, Assigns NewOpts As LZMA.LZMAOptions)
 ```

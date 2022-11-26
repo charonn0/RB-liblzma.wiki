@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[LZMAOptions](https://github.com/charonn0/RB-liblzma/wiki/LZMA.LZMAOptions).MatchFinder
 
 ## Property Declaration
-```vbnet
+```realbasic
  Dim MatchFinder As LZMA.MatchFinder
 ```
 

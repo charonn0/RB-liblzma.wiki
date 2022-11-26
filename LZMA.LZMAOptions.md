@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).LZMAOptions
 
 ## Class declaration
-```vbnet
+```realbasic
  Protected Class LZMAOptions
 ```
 

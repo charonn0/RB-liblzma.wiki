@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).EncoderMemoryUse
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Protected Function EncoderMemoryUse(Preset As UInt32) As UInt64
 ```
 

@@ -1,7 +1,7 @@
 # [LZMA](https://github.com/charonn0/RB-liblzma/wiki/LZMA).[Codecs](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs).[BasicDecoder](https://github.com/charonn0/RB-liblzma/wiki/LZMA.Codecs.BasicDecoder).Constructor
 
 ## Method Signature
-```vbnet 
+```realbasic 
  Sub Constructor(MemoryLimit As UInt64, Flags As UInt32)
 ```
 ## Parameters
